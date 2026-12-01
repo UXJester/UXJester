@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">Bryan Gulley's GitHub Stats, Rank: B</title>
-        <desc id="descId">Total Stars Earned: 1, Total Commits  : 497, Total PRs: 115, Total Issues: 73, Contributed to (last year): 7</desc>
+        <desc id="descId">Total Stars Earned: 1, Total Commits  : 497, Total PRs: 120, Total Issues: 90, Contributed to (last year): 7</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 138.36340584890024;
+        stroke-dashoffset: 136.46895017538262;
       }
     }
   
@@ -192,7 +192,7 @@
         x="219.01"
         y="12.5"
         data-testid="prs"
-      >115</text>
+      >120</text>
     </g>
   </g><g transform="translate(0, 120)">
     <g class="stagger" style="animation-delay: 900ms" transform="translate(25, 0)">
@@ -207,7 +207,7 @@
         x="219.01"
         y="12.5"
         data-testid="issues"
-      >73</text>
+      >90</text>
     </g>
   </g><g transform="translate(0, 160)">
     <g class="stagger" style="animation-delay: 1050ms" transform="translate(25, 0)">
